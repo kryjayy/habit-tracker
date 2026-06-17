@@ -1,0 +1,80 @@
+{
+    "2026-03-04": {
+        "Study": true,
+        "Gym": true,
+        "Vitamins": true,
+        "Journaling": true,
+        "No lust": true,
+        "Record": true,
+        "Post": false
+    },
+    "2026-03-05": {
+        "Study": true,
+        "Gym/Pushups": false,
+        "Take Vitamins": false,
+        "Journaling": true,
+        "No lust": true,
+        "Bible study/Quiet time": true,
+        "Record videos": true,
+        "Code": true,
+        "Post/edit ": false
+    },
+    "2026-03-06": {
+        "Study": true,
+        "Gym/Pushups": true,
+        "Take Vitamins": false,
+        "Journaling": false,
+        "RISA A FAT FUCK": true,
+        "Bible study/Quiet time": true,
+        "Record videos": false,
+        "Post/edit": false
+    },
+    "2026-03-08": {
+        "Study": false,
+        "Gym/Pushups": false,
+        "Take Vitamins": true,
+        "Journaling": true,
+        "No lust": true,
+        "Bible study/Quiet time": true,
+        "Record videos": false,
+        "Post/edit": false
+    },
+    "2026-03-09": {
+        "Study": false,
+        "Gym/Pushups": false,
+        "Take Vitamins": false,
+        "Journaling": false,
+        "No lust": false,
+        "Bible study/Quiet time": false,
+        "Record videos": false,
+        "Post/edit": false
+    },
+    "2026-03-10": {
+        "Study": false,
+        "Gym/Pushups": true,
+        "Take Vitamins": false,
+        "Journaling": true,
+        "No lust": true,
+        "Bible study/Quiet time": true,
+        "Record videos": false,
+        "Post/edit": false
+    },
+    "2026-03-17": {
+        "Study": true,
+        "Gym/Pushups": true,
+        "Take Vitamins": true,
+        "Journaling": true,
+        "Bible study/Quiet time": true,
+        "Record videos": false,
+        "Post/edit": false
+    },
+    "2026-04-24": {
+        "Study": true,
+        "Gym/Pushups": true,
+        "Take Vitamins": false,
+        "Journaling": true,
+        "Bible study/Quiet time": false,
+        "Record videos": false,
+        "Post/edit": false
+    }
+}
